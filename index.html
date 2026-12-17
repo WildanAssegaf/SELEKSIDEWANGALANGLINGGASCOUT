@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dewan Galang Lingga Scout</title>
+<meta name="claude:search" content="Halaman pengumuman penerimaan calon Dewan Galang (Pramuka Penggalang). Alurnya tiga layar: cari nama, nyalakan api unggun, lalu cek nama di daftar kelas dan lihat ejaan semaphore. Nyaman di layar HP.">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--langit:#c9ecfb;--daun:#1e7a4c;--rimba:#12402d;--merah:#d92d20;--api:#ffb020;--khaki:#f1dfae;--coklat:#6a4426;--putih:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;font:500 17px/1.6 Nunito,system-ui,sans-serif;color:var(--rimba);background:var(--putih)}
+h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:10px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+button{font:900 1rem Nunito,sans-serif;cursor:pointer}
+.btn{display:inline-block;background:var(--merah);color:#fff;border:0;border-radius:40px;padding:13px 26px;text-decoration:none;font-weight:900;box-shadow:0 5px 0 #8f170f}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #8f170f}
+:focus-visible{outline:4px solid var(--api);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.layar{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.layar[hidden],[hidden]{display:none!important}
+.isi{width:100%;max-width:480px;margin:0 auto;padding:18px 18px 24px;flex:1}
+.bunting{display:block;width:100%;height:30px;flex:none}
+.langkah{display:flex;gap:6px;list-style:none;margin-bottom:16px;font-size:.85rem;font-weight:900;text-align:center}
+.langkah li{flex:1;border-top:6px solid #0002;padding-top:4px}
+.langkah li[aria-current]{border-color:var(--api)}
+h1{font-size:clamp(2rem,10vw,2.8rem);margin:6px 0 10px}
+h2{font-size:clamp(1.8rem,8vw,2.4rem)}
+.btn{display:block;width:100%;min-height:52px;text-align:center;margin-top:14px;touch-action:manipulation}
+.polos{display:block;width:100%;min-height:48px;margin-top:10px;background:none;border:0;color:inherit;text-decoration:underline}
+#s1{background:var(--langit)}
+.org{font-weight:900;color:var(--coklat)}
+#q{width:100%;min-height:56px;font:700 1.1rem Nunito,sans-serif;padding:12px 18px;border:4px solid var(--coklat);border-radius:16px;color:var(--rimba);margin-top:6px}
+label{display:block;font-weight:900;margin-top:16px}
+#saran{list-style:none;display:grid;gap:8px;margin-top:10px}
+#saran button{width:100%;min-height:52px;text-align:left;background:var(--daun);color:#fff;border:0;border-radius:12px;padding:10px 16px}
+#kosong{margin-top:8px;font-weight:700}
+.scene{display:block;width:100%;height:150px;flex:none}
+.bendera{animation:kibar 2.4s ease-in-out infinite;transform-origin:600px 60px}
+@keyframes kibar{50%{transform:skewY(5deg) scaleX(.94)}}
+#s2{background:#0f2440;color:#fff;text-align:center}
+#s2 .langkah li{border-color:#fff3}#s2 .langkah li[aria-current]{border-color:var(--api)}
+#tungku{display:block;width:100%;background:none;border:0;touch-action:manipulation}
+#tungku svg{width:100%;max-width:300px;max-height:38dvh}
+#nyala{transform-origin:150px 180px;transform:scale(0);transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+#nyala path{animation:goyang .7s ease-in-out infinite alternate;transform-origin:150px 180px}
+@keyframes goyang{to{transform:scale(.93,1.07) skewX(3deg)}}
+#s3{background:var(--khaki)}
+.kartu{background:#fff;border-radius:20px;border:3px dashed var(--coklat);padding:20px;margin-bottom:14px}
+.kartu h2{margin:8px 0 2px}
+.lulus{display:inline-block;background:var(--merah);color:#fff;font-weight:900;border-radius:30px;padding:2px 16px}
+.sema{background:var(--langit);border-radius:20px;padding:12px;text-align:center}
+.sema svg{width:100%;max-width:220px}
+.lengan{transform-origin:150px 120px;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+#huruf{font:400 2.8rem/1 "Lilita One",sans-serif;min-height:2.8rem}
+#eja{font-weight:900;letter-spacing:.15em;overflow-wrap:anywhere}
+#eja b{background:var(--api);border-radius:6px;padding:0 3px}
+#list{list-style:none;display:grid;gap:8px;margin-top:10px}
+#list li{background:#fff;border-radius:12px;padding:10px 14px;font-weight:700}
+#list li.saya{background:var(--daun);color:#fff;outline:4px solid var(--api)}
+#bukti{margin-top:16px;font-weight:900}
+.kertas{position:fixed;top:-20px;width:10px;height:16px;pointer-events:none;animation:jatuh 2.4s ease-in forwards}
+@keyframes jatuh{to{transform:translateY(105vh) rotate(720deg)}}
+</style>
+<main>
+<section class="layar" id="s1">
+<svg class="bunting" aria-hidden="true"><defs><pattern id="b1" width="40" height="30" patternUnits="userSpaceOnUse"><path d="M0 3h20L10 26z" fill="#d92d20"/><path d="M20 3h20L30 26z" fill="#fff"/><path d="M0 3h40" stroke="#6a4426" stroke-width="4"/></pattern></defs><rect width="100%" height="30" fill="url(#b1)"/></svg>
+<div class="isi">
+<ol class="langkah"><li aria-current=step>Cari nama</li><li>Api unggun</li><li>Cek nama</li></ol>
+<p class="org">Lingga Scout, SMP N 3 Kaliwungu</p>
+<h1>Penerimaan calon Dewan Galang</h1>
+<label for="q">Ketik namamu</label>
+<input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search" placeholder="Contoh: Aqila">
+<ul id="saran"></ul>
+<p id="kosong" role="status"></p>
+</div>
+<svg class="scene" viewBox="0 0 800 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="480" cy="100" r="34" fill="#ffb020"/>
+<path d="M0 170Q180 70 390 160T800 130V260H0z" fill="#63b36b"/>
+<path d="M0 215Q230 140 450 205T800 190V260H0z" fill="#1e7a4c"/>
+<path d="M600 205V52" stroke="#6a4426" stroke-width="6" stroke-linecap="round"/>
+<g class="bendera"><path d="M603 56h66v22h-66z" fill="#d92d20"/><path d="M603 78h66v22h-66z" fill="#fff"/></g>
+<path d="M120 225l70-95 70 95z" fill="#ffb020"/><path d="M190 130l-22 95h44z" fill="#6a4426"/>
+<path d="M270 232l48-66 48 66z" fill="#d92d20"/><path d="M318 166l-14 66h28z" fill="#12402d"/>
+<g fill="#12402d"><path d="M40 215l26-70 26 70zM720 222l30-84 30 84zM680 232l20-52 20 52z"/></g>
+</svg>
+</section>
+<section class="layar" id="s2" hidden>
+<svg class="bunting" aria-hidden="true"><defs><pattern id="b2" width="40" height="30" patternUnits="userSpaceOnUse"><path d="M0 3h20L10 26z" fill="#d92d20"/><path d="M20 3h20L30 26z" fill="#fff"/><path d="M0 3h40" stroke="#6a4426" stroke-width="4"/></pattern></defs><rect width="100%" height="30" fill="url(#b2)"/></svg>
+<div class="isi">
+<ol class="langkah"><li>Cari nama</li><li aria-current=step>Api unggun</li><li>Cek nama</li></ol>
+<h2 tabindex="-1">Namamu ketemu!</h2>
+<p>Nyalakan api unggun dulu. Ketuk tiga kali.</p>
+<button id="tungku" aria-label="Tambah kayu"><svg viewBox="0 0 300 220"><g id="nyala"><path d="M150 25q75 75 45 125-18 32-45 32t-45-32q-25-45 15-80 0 30 18 35-12-40 12-80z" fill="#ff6a1a"/><path d="M150 90q40 45 20 75-8 14-20 14t-20-14q-15-30 20-75z" fill="#ffd21f"/></g><path d="M80 180l140 28M220 180L80 208" stroke="#8a5a32" stroke-width="18" stroke-linecap="round"/></svg></button>
+<p id="pesan" role="status"></p>
+<button class="btn" id="kayu"></button>
+<button class="polos" data-ke="cari">Bukan saya, cari lagi</button>
+</div>
+</section>
+<section class="layar" id="s3" hidden>
+<svg class="bunting" aria-hidden="true"><defs><pattern id="b3" width="40" height="30" patternUnits="userSpaceOnUse"><path d="M0 3h20L10 26z" fill="#d92d20"/><path d="M20 3h20L30 26z" fill="#fff"/><path d="M0 3h40" stroke="#6a4426" stroke-width="4"/></pattern></defs><rect width="100%" height="30" fill="url(#b3)"/></svg>
+<div class="isi">
+<ol class="langkah"><li>Cari nama</li><li>Api unggun</li><li aria-current=step>Cek nama</li></ol>
+<div class="kartu">
+<span class="lulus">Lulus seleksi</span>
+<h2 id="nm" tabindex="-1"></h2>
+<p>Kelas <strong id="kl"></strong>. Selamat bergabung sebagai calon Dewan Galang!</p>
+</div>
+<div class="sema">
+<svg viewBox="0 0 300 270" role="img" aria-label="Pramuka memberi isyarat semaphore">
+<path d="M132 180l-10 75M168 180l10 75" stroke="#6a4426" stroke-width="17" stroke-linecap="round"/>
+<path d="M125 105h50l4 82h-58z" fill="#c8a165"/>
+<path d="M130 105l20 36 20-36z" fill="#d92d20"/><path d="M140 105l10 36 10-36z" fill="#fff"/>
+<circle cx="150" cy="76" r="27" fill="#f2c29b"/>
+<path d="M118 66q32-48 64 0z" fill="#6a4426"/><path d="M110 66h80" stroke="#6a4426" stroke-width="7" stroke-linecap="round"/>
+<circle cx="141" cy="79" r="3" fill="#12402d"/><circle cx="159" cy="79" r="3" fill="#12402d"/><path d="M140 89q10 8 20 0" fill="none" stroke="#12402d" stroke-width="3" stroke-linecap="round"/>
+<g class="lengan" id="l1"><path d="M150 120v72" stroke="#6a4426" stroke-width="15" stroke-linecap="round"/><path d="M150 120v72" stroke="#c8a165" stroke-width="11" stroke-linecap="round"/><path d="M150 188v44" stroke="#6a4426" stroke-width="4"/><path d="M150 196h34v34h-34z" fill="#d92d20"/><path d="M184 196v34h-34z" fill="#ffd21f"/></g>
+<g class="lengan" id="l2"><path d="M150 120v72" stroke="#6a4426" stroke-width="15" stroke-linecap="round"/><path d="M150 120v72" stroke="#c8a165" stroke-width="11" stroke-linecap="round"/><path d="M150 188v44" stroke="#6a4426" stroke-width="4"/><path d="M150 196h-34v34h34z" fill="#d92d20"/><path d="M116 196v34h34z" fill="#ffd21f"/></g>
+</svg>
+<div id="huruf" aria-hidden="true"></div>
+<p id="eja"></p>
+<button class="polos" id="ulang">Putar ulang sandi</button>
+</div>
+<button class="btn" id="cek"></button>
+<div id="daftar" hidden>
+<p id="bukti" role="status"></p>
+<ul id="list"></ul>
+</div>
+<button class="polos" data-ke="cari">Cari nama lain</button>
+</div>
+</section>
+</main>
+<script>
+const D={"7A":"Bintang Cahaya A.|Agan Satria Handoyo|Putra Ammar Zadden|Ahmad Rizki Febrian|Kurniafi Tri N.|Delisa Shadrina A.|Raisya Aika A.S.|Sri Purnomoningtyas|Annisatul Hasanah|Aqila Putri Winata|Olivia Maulida Putriani",
+"7B":"Alleta Marsya Salsabilla|Qurrota A'yun|Syahria Putri Wanda R.|A. Fikri Al Sidiq|Maulida Yasminna F.|Aina Talitha Z.",
+"7C":"Elvira Ramadhani Putri I.|Syara Gladys A.|Aruna Sachia Sifian|Della Ariani Azalia",
+"7D":"Zahwa Humaira Putri S.|Rindu Pelangining Gusti|Shaqilla Visabita Ashabil|Laurissa Bethania|Arvi Putri Sekar S.|Alesha Shafeeya Al Amira",
+"7E":"Putri Zahra F.|Almaaidah Habibina|Zahira Devalina|Naya Meitha L.T.|Naura Hasna Adinda|Nicholas Hasudungan Nadhea|Axel Agung Yuwono",
+"7F":"Cintya Febriyani Kusumawati|Safeeya Rizki A.|Anggun Deslita M.|Belqis Fatimatul Zahra|Arkis A. Shanum|Riska Putri|Elsa Vania Dewi|Fira Fazila|Dwi Purnomo|M. Jazza El Aufa|M. Zadda Fadhullah",
+"8A":"Qori' Ramadhani|Dzakiya Raziqa T.|Aufathur R.Z.|Aqila Alifta Aini",
+"8B":"Hafiz Muzakki|Mentari Febriyanti Brs Saragi|Syifa Azzahra",
+"8C":"Queenayya Mahrelieva Febian","8D":"Bustaan Arfiano M.",
+"8E":"Maya Fita I.|Rany Desiana Putri|Adhellia Salma Syifa A.",
+"8F":"Daffa Sofian Husein|Affriliani|Aisyah Azzahra|Nadhifa Harni Hidayah|Rifda Hasna Adawiyyah"};
+const all=Object.entries(D).flatMap(([k,v])=>v.split("|").map(n=>({n,k}))).sort((a,b)=>a.n.localeCompare(b.n));
+const $=id=>document.getElementById(id), diam=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
+/* posisi lengan: 0 bawah, lalu tiap 45 derajat searah jarum jam dilihat penonton */
+const S={A:"01",B:"02",C:"03",D:"04",E:"05",F:"06",G:"07",H:"12",I:"13",J:"46",K:"14",L:"15",M:"16",N:"17",O:"23",P:"24",Q:"25",R:"26",S:"27",T:"34",U:"35",V:"47",W:"56",X:"57",Y:"36",Z:"67"};
+let timer,aktif,kayu=0;
+function pose(a,b){$("l1").style.transform=`rotate(${a*45}deg)`;$("l2").style.transform=`rotate(${b*45}deg)`}
+function eja(nama){
+  clearTimeout(timer);
+  const kata=nama.split(" ").find(w=>w.replace(/[^a-z]/gi,"").length>1)||nama;
+  const h=[...kata.toUpperCase()].filter(c=>S[c]);let i=0;
+  (function langkah(){
+    $("eja").replaceChildren(...h.map((c,j)=>el(j===i?"b":"span",c)));
+    if(i>=h.length){$("huruf").textContent="✓";pose(0,0);return}
+    $("huruf").textContent=h[i];pose(+S[h[i]][0],+S[h[i]][1]);i++;timer=setTimeout(langkah,1100);
+  })();
+}
+function pesta(){
+  if(diam)return;
+  for(let i=0;i<40;i++){const p=el("span");p.className="kertas";p.style.cssText=`left:${Math.random()*100}vw;background:${["#d92d20","#ffb020","#1e7a4c","#3aa7e0"][i%4]};animation-delay:${Math.random()*.6}s`;document.body.append(p);setTimeout(()=>p.remove(),3300)}
+}
+function api(){
+  $("nyala").style.transform=`scale(${kayu/3})`;
+  $("pesan").textContent=kayu===3?"Api unggun menyala!":`Kayu: ${kayu} dari 3`;
+  $("kayu").textContent=kayu===3?"Cek namaku":"Tambah kayu";
+}
+function tambah(){if(kayu<3){kayu++;api();navigator.vibrate?.(40);if(kayu===3)pesta()}}
+/* layar mengikuti #hash supaya tombol kembali Android mundur satu langkah */
+function tampil(){
+  let h=location.hash.slice(1);
+  if(!aktif||(h!=="api"&&h!=="hasil"))h="cari";
+  if(h==="hasil"&&kayu<3)h="api";
+  const id={cari:"s1",api:"s2",hasil:"s3"}[h];
+  document.querySelectorAll(".layar").forEach(s=>s.hidden=s.id!==id);
+  clearTimeout(timer);scrollTo(0,0);
+  if(h==="hasil")eja(aktif.n);
+  if(h!=="cari")$(id).querySelector("h2").focus({preventScroll:true});
+}
+function ke(h){if(location.hash==="#"+h)tampil();else location.hash=h}
+function pilih(o){
+  aktif=o;kayu=0;api();document.activeElement.blur();
+  $("nm").textContent=o.n;$("kl").textContent=o.k;
+  $("daftar").hidden=true;$("cek").textContent=`Cek namaku di daftar kelas ${o.k}`;
+  ke("api");
+}
+$("q").oninput=()=>{
+  const q=$("q").value.trim().toLowerCase();
+  const h=q.length<2?[]:all.filter(o=>o.n.toLowerCase().includes(q));
+  $("saran").replaceChildren(...h.slice(0,5).map(o=>{const li=el("li"),b=el("button",`${o.n} (${o.k})`);b.onclick=()=>pilih(o);li.append(b);return li}));
+  $("kosong").textContent=q.length<2?"":!h.length?"Nama belum ditemukan. Coba ejaan lain atau tanyakan ke kakak pembina.":h.length>5?"Ketik lebih lengkap kalau namamu belum muncul.":"";
+};
+$("q").onkeydown=e=>{if(e.key==="Enter")$("q").blur()};
+$("tungku").onclick=tambah;
+$("kayu").onclick=()=>kayu<3?tambah():ke("hasil");
+$("ulang").onclick=()=>eja(aktif.n);
+$("cek").onclick=()=>{
+  const k=all.filter(o=>o.k===aktif.k);
+  $("bukti").textContent=`Benar, namamu ada di daftar kelas ${aktif.k} (${k.length} nama).`;
+  $("list").replaceChildren(...k.map(o=>{const li=el("li",o.n);if(o===aktif)li.className="saya";return li}));
+  $("daftar").hidden=false;$("list").querySelector(".saya").scrollIntoView({block:"center"});
+};
+document.querySelectorAll("[data-ke]").forEach(b=>b.onclick=()=>{$("q").value="";$("q").oninput();aktif=null;ke(b.dataset.ke)});
+addEventListener("hashchange",tampil);
+api();tampil();
+</script>
+</body>
+</html>
